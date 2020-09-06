@@ -2,7 +2,7 @@
 Do not configure VLANs now
 The WAN interface name should be changed to em0
 The LAN interface name should be changed to em1
-If prompted for an optional interface, just select "<ENTER>"
+If prompted for an optional interface, just select "ENTER"
 ## Set Interface IP address
 Select Option 2 
 ### If you are setting up WAN
