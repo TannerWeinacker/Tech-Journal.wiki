@@ -1,3 +1,3 @@
 * [[Setup]]
 * [[Notes]]
-* [[Interesting Terms]]
+* [[Interesting Terms 2]]
