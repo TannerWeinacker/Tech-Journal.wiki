@@ -1,4 +1,5 @@
 * [[Setup]]
 * [[AD01 setup]]
 * [[WKS01 Changes and next steps]]
+* [[Verification]]
 * [[Interesting Terms 2]]
