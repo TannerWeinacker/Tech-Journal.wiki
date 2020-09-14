@@ -1,3 +1,3 @@
 * [[Setup]]
-* [[Notes 2]]
+* [[AD01 setup]]
 * [[Interesting Terms 2]]
