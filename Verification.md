@@ -1,0 +1,2 @@
+* To check that this was done correctly go back to the ad system go back to the AD users and computers and select computers, in there you should see the wks01 station
+* Make sure that you can ping google or get to the internet in some way on all the systems
