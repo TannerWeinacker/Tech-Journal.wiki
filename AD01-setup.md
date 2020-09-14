@@ -10,7 +10,7 @@
 * Create two users. The first should be tanner.weinacker-adm, once this is created right click and select "add to a group" and add it to "Domain Admins"
 * For the second user just create tanner.weinacker
 
-###What is really going on here
+### What is really going on here
 * In this section we assigned the Ip address, gateway, netmask, and DNS. That was the initial part for this to work. We needed to do this so that we could fully configure the ADDS to work with the other systems.
 * For a brief introduction to this: https://learning.oreilly.com/library/view/windows-server-cookbook/0596006330/ch15.html
 * For definitions for terms like Forest, Reverse lookup zones, PTR, and other click [[Interesting Terms 2]]
