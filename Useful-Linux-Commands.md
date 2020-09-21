@@ -6,6 +6,6 @@
 * du command - This command is used to estimate how much disk space each file or subdirectory uses
 > * For this command to be readable for us we use du -h /home/ . . .
 
-* /kill command - This will terminate any process/ you can use this to reload processes.
+* kill command - This will terminate any process/ you can use this to reload processes.
 > * SIGTERM - This will request a process to stop running but will allow it time to save its progress
 > * SIGKILL - This forces a program to stop immediately
