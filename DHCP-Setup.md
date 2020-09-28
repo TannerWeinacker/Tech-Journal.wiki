@@ -11,6 +11,6 @@
 > > * option domain-name "tanner.local";
 > > * option domain-name-servers 10.0.5.5;
 > > * range 10.0.5.100 10.0.5.150;
-> }
+> * }
 * to quit use ZZ
 
