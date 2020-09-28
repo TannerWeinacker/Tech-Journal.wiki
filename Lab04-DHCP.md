@@ -1,5 +1,5 @@
 * [[PuTTY]]
 * [[DHCP Setup]]
-* [[Check]]
+* [[Windows/Check]]
 * [[Changing default time]]
 * [[Extra DHCP]]
