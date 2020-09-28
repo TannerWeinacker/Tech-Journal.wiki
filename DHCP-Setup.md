@@ -6,11 +6,11 @@
 *  "vi /etc/dhcp/dhcpd.conf"
 * In here add the following:
 > subnet 10.0.5.0 netmask 255.255.255.0 {
-> > option routers 10.0.5.2;
-> > option subnet-mask 255.255.255.0;
-> > option domain-name "tanner.local";
-> > option domain-name-servers 10.0.5.5;
-> > range 10.0.5.100 10.0.5.150;
+> > * option routers 10.0.5.2;
+> > * option subnet-mask 255.255.255.0;
+> > * option domain-name "tanner.local";
+> > * option domain-name-servers 10.0.5.5;
+> > * range 10.0.5.100 10.0.5.150;
 > }
 * to quit use ZZ
 
