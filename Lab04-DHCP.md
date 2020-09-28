@@ -2,4 +2,5 @@
 * [[DHCP Setup]]
 * [[Windows/Check]]
 * [[Changing default time]]
+* [[Securing SSH]]
 * [[Extra DHCP]]
