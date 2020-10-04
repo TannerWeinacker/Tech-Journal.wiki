@@ -3,3 +3,4 @@
 ## [[ Lab03 Linux ]]
 ## [[ Lab04 DHCP ]]
 ## [[ Linux File Permissions ]]
+## [[ Steps for Week 6 ]]
