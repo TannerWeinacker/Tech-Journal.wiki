@@ -2,4 +2,5 @@
 * [[Setting up Static Network Address Settings]]
 * [[Updating AD02]]
 * [[Setting Up OU]]
+* [[File and Storage Services]]
 * [[Mapping Drives]]
