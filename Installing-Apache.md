@@ -5,3 +5,8 @@
 * firewall-cmd --reload
 ### To check that it was added
 * firewall-cmd --list-all
+
+### Enable httpd
+* systemctl enable httpd
+* systemctl start httpd
+
