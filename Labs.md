@@ -5,3 +5,5 @@
 ## [[ Linux File Permissions ]]
 ## [[ Steps for Week 6 ]]
 ## [[ Lab Server Core & Remote Admin Tools ]]
+## [[ Lab DHCP is DOWN! ]]
+## [[ Lab Apache Lab ]]
