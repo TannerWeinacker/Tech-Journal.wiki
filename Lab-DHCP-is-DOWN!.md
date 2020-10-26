@@ -1,1 +1,1 @@
-* [[Installing and Setup]]
+* [[Important Commands]]
