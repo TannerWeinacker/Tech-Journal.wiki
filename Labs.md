@@ -7,3 +7,4 @@
 ## [[Lab Server Core & Remote Admin Tools]]
 ## [[ Lab DHCP is DOWN! ]]
 ## [[ Lab Apache Lab ]]
+## [[ Lab Bash Scripting ]]
